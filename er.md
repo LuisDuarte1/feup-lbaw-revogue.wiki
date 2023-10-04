@@ -140,8 +140,7 @@ This artifact contains the specification of the actors and their user stories, d
 | BR04 | User interaction with own product | Users won’t be able to buy their own products or review themselves |
 | BR05 | Minimum age | Users below 18 years old won’t be able to create an account in the website |
 | BR06 | 1 review per purchase | Users can’t write more than one review per purchase |
-| BR07 | 1 value per descriptive category
- | Each product must have only one option selected per category |
+| BR07 | 1 value per descriptive category | Each product must have only one option selected per category |
 | BR08 | Limited number of tags | Each article can have a maximum of 10 tags |
 | BR09 | Platform fees | When an Authenticated User sells an item the platform keeps 1.5% of the sale so that it can use it for revenue and to grow the platform futher(by incentivizing purchases with platform-wide discounts) |
 
