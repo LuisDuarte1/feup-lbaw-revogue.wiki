@@ -40,22 +40,22 @@ For each class, the attributes, associations and constraints are included in the
 
 | Relation reference | Relation Compact Notation |
 | --- | --- |
-| R01 | User (<u>id</u>, username **UK NN**, display_name **NN**, email **UK** **NN**, profile_image_path, bio, creation_date **NN** **DF** Today **CK** creation_date ≤ Today, account_status **NN** **DF** needs_confirmation, password) |
-| R02 | Product (<u>id</u>, slug **UK** **NN**, name **NN**, description, price **NN** **CK** price ≥ 0, creation_date **NN** **DF** Today **CK** creation_date ≤ Today, image_paths **NN** **CK** length ≥ 1, soldBy→User) |
-| R03 | Order (<u>id</u>, creation_date **NN** **DF** Today **CK** creation_date ≤ Today, status **NN** **CK** status IN OrderStatus) |
-| R04 | Attributes(<u>text</u> **NN**, <u>value</u> **NN**) |
-| R05 | ProductAtributes(<u>product_id</u> → Product **NN**, <u>key</u> → Attribute **NN**, value **NN**) |
-| R06 | FederatedAuthentication(<u>provider</u>, refresh_token **NN**, access_token **NN**, <u>user</u>→User **NN**) |
-| R07 | Message(<u>id</u>, sent_date **NN** **DF** Today **CK** sent_date ≤ Today, message_type **NN** **CK** message_type IN MessageType, message_content, image_path, bargain_status, proposed_price, from→User **NN**, to→User **NN**, subject→Product **NN**) |
-| R08 | Voucher(<u>code</u>, belongs_user→User **NN**, product→Product **NN**, bargain→Message **NN**) |
-| R09 | Review(<u>id</u>, order_id→Order **NN**, reviewer→User **NN**, reviewed→User **NN**, stars **NN**, description, image_paths **NN** **CK** length ≥ 1) |
-| R10 | Report(<u>id</u>, reason **NN**, creation_date **NN** **CK** creation_date ≤ Today, is_closed **NN** **DF** false, admin→Admin, report_type **NN** **CK** report_type IN ReportType, reporter→User **NN**, reported→User, product→Product, message→Message) |
-| R11 | Notification(<u>id</u>, creation_date **NN** **DF** today **CK** ≤ today, read **NN** **DF** false, dismissed **NN** **DF** false, notification_type **NN**, order_id→Order, wishlist_product → Product, cart_product→Product, review→Review, message→Message, belongs_to→User **NN**) |
-| R12 | ProductWishlist(<u>user</u>→User **NN**, <u>product</u>→Product **NN**) |
-| R13 | CartProduct(<u>user</u>→User **NN**, <u>product</u>→Product **NN**, applied_voucher → Voucher) |
-| R14 | Admin(<u>id</u>, email **UK** **NN**, profile_image_path, creation_date **NN** **DF** Today **CK** creation_date ≤ Today, password) |
-| R15 | OrderProduct(<u>product</u>→Product **UK** **NN**, <u>order</u>→Order **NN**, discount **NN** **DF** 0 **CK** discount ≥ 0) |
-| R16 | Payout(<u>id</u>, payout_date **NN** **CK** payout_date ≤ Today, tax **NN** **CK** 0 ≤ tax ≤ 1, user→User) |
+| R01 | User (<ins>id</ins>, username **UK NN**, display_name **NN**, email **UK** **NN**, profile_image_path, bio, creation_date **NN** **DF** Today **CK** creation_date ≤ Today, account_status **NN** **DF** needs_confirmation, password) |
+| R02 | Product (<ins>id</ins>, slug **UK** **NN**, name **NN**, description, price **NN** **CK** price ≥ 0, creation_date **NN** **DF** Today **CK** creation_date ≤ Today, image_paths **NN** **CK** length ≥ 1, soldBy→User) |
+| R03 | Order (<ins>id</ins>, creation_date **NN** **DF** Today **CK** creation_date ≤ Today, status **NN** **CK** status IN OrderStatus) |
+| R04 | Attributes(<ins>text</ins> **NN**, <ins>value</ins> **NN**) |
+| R05 | ProductAtributes(<ins>product_id</ins> → Product **NN**, <ins>key</ins> → Attribute **NN**, value **NN**) |
+| R06 | FederatedAuthentication(<ins>provider</ins>, refresh_token **NN**, access_token **NN**, <ins>user</ins>→User **NN**) |
+| R07 | Message(<ins>id</ins>, sent_date **NN** **DF** Today **CK** sent_date ≤ Today, message_type **NN** **CK** message_type IN MessageType, message_content, image_path, bargain_status, proposed_price, from→User **NN**, to→User **NN**, subject→Product **NN**) |
+| R08 | Voucher(<ins>code</ins>, belongs_user→User **NN**, product→Product **NN**, bargain→Message **NN**) |
+| R09 | Review(<ins>id</ins>, order_id→Order **NN**, reviewer→User **NN**, reviewed→User **NN**, stars **NN**, description, image_paths **NN** **CK** length ≥ 1) |
+| R10 | Report(<ins>id</ins>, reason **NN**, creation_date **NN** **CK** creation_date ≤ Today, is_closed **NN** **DF** false, admin→Admin, report_type **NN** **CK** report_type IN ReportType, reporter→User **NN**, reported→User, product→Product, message→Message) |
+| R11 | Notification(<ins>id</ins>, creation_date **NN** **DF** today **CK** ≤ today, read **NN** **DF** false, dismissed **NN** **DF** false, notification_type **NN**, order_id→Order, wishlist_product → Product, cart_product→Product, review→Review, message→Message, belongs_to→User **NN**) |
+| R12 | ProductWishlist(<ins>user</ins>→User **NN**, <ins>product</ins>→Product **NN**) |
+| R13 | CartProduct(<ins>user</ins>→User **NN**, <ins>product</ins>→Product **NN**, applied_voucher → Voucher) |
+| R14 | Admin(<ins>id</ins>, email **UK** **NN**, profile_image_path, creation_date **NN** **DF** Today **CK** creation_date ≤ Today, password) |
+| R15 | OrderProduct(<ins>product</ins>→Product **UK** **NN**, <ins>order</ins>→Order **NN**, discount **NN** **DF** 0 **CK** discount ≥ 0) |
+| R16 | Payout(<ins>id</ins>, payout_date **NN** **CK** payout_date ≤ Today, tax **NN** **CK** 0 ≤ tax ≤ 1, user→User) |
 
 Label:
 
