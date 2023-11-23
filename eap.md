@@ -614,6 +614,46 @@ paths:
       responses:
         '200':
           description: Complete the buy and redirect to the home page
+  /products/{id}/delete:
+    parameters:
+      - in: path
+        name: id
+        schema:
+          type: integer
+        required: true
+    post:
+      tags:
+        - M02
+      operationId: R211
+      summary: Delete Product action
+      description: Deletes product if it's own product and not sold. own
+      responses:
+        '200':
+          description: Delete the product and redirect to the home page
+  /products/{id}/edit:
+    parameters:
+      - in: path
+        name: id
+        schema:
+          type: integer
+        required: true
+    get:
+      tags:
+        - M02
+      operationId: R212
+      summary: Edit product page
+      responses:
+        '200':
+          description: Returns edit product page
+    post:
+      tags:
+        - M02
+      operationId: R213
+      summary: Edit Product action
+      description: Edit product if it's own product and not sold. own
+      responses:
+        '200':
+          description: Edit the product and redirect to the product page
 ```
 
 ---
@@ -689,6 +729,9 @@ paths:
 | R208: New Products Page | GET /products/new |
 | R209: New Products Action | POST /products/new |
 | R210: Products List Page | GET /products |
+| R211: Product Delete Action | POST /products/{id}/delete |
+| R212: Product Edit page | GET /products/{id}/edit |
+| R213: Product Edit action | POST /products/{id}/edit |
 
 > Module M04: **Order and Checkout**
 > 
