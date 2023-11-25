@@ -15,7 +15,7 @@
 | M01: Authentication and User Profile | Web Resources associated with user authentication and individual profile management. Includes the following system features: login/logout, registration, credential recovery, viewing and editing personal information and payment option management.  |
 | --- | --- |
 | M02: Shop | Web Resources related to the overall operation of the shop. They encompass the following system functionalities: product search and filter, product listing, the ability to view and edit product details, and the option to add and delete products. Users can sell and buy products simultaneously, with the option to add items to their wishlist. When an item is purchased, it's added to the cart. |
-| M03: Messages and Reviews | The web resources associated with the interaction between a buyer and a seller (messages) and the exchange of reviews for the sellers. This involves discussing product details, offering potential discounts, and evaluating both the buyer and the buyer's purchase. |
+| M03: Messages and Reviews | The web resources associated with the interaction between a buyer and a seller (messages) and the submission of reviews by buyers. This involves discussing product details, offering potential discounts, and assessing both the buyer's experience and the purchased item(s). |
 | M04: Order and Checkout | Web resources associated with orders and the checkout process. They encompass the following system functionalities: adding an order, viewing purchase history, tracking an order, cancelling an order, adding shipping and payment details, and receiving notifications when the order status changes. |
 | M05: Reports and Tickets | Web resources associated with reports and tickets. Includes the following system features: add report, view report, add ticket, view ticket and delete ticket. |
 | M06: User Administration/Static Pages | Web resources associated with user administration and platform moderation. Includes the following system features: view reports, ban/unban users, delete orders, delete user accounts, view and change user information, and view system access details for each user. Web resources including static content that are associated with this module: Dashboard, FAQ, About Us, Services and Contacts. |
@@ -33,8 +33,7 @@
 > OpenAPI specification in YAML format to describe the vertical prototype's web resources.
 > 
 
-> Link to the a7_openapi.yaml file in the group's repository.
-> 
+> [open_api_yaml](https://git.fe.up.pt/lbaw/lbaw2324/lbaw23107/-/blob/main/openapi.yml?ref_type=heads)
 
 ```yaml
 openapi: '3.0.2'
@@ -776,7 +775,7 @@ paths:
 ## Revision history
 
 Changes made to the first submission:
-
+- Added a direct link to the open api file and rephrased the reviews portion of the web resources
 ---
 
 GROUP23107, 22/11/2023
